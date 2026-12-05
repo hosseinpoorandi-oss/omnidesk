@@ -1,4 +1,4 @@
-name: H&S Seoirani Windows EXE
+name: Build Windows EXE
 on:
   workflow_dispatch:
   push:
@@ -20,4 +20,4 @@ jobs:
         with:
           name: OmniDesk-Windows
           path: |
-            release/*.exef
+            release/*.exe
